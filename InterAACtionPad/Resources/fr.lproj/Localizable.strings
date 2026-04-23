@@ -1,0 +1,52 @@
+/* App */
+"app.title" = "InterAACtionPad";
+
+/* Modules */
+"module.augcom.title" = "AugCom";
+"module.augcom.subtitle" = "Tableau de communication pictographique";
+"module.visual_scene.title" = "Visual Scene";
+"module.visual_scene.subtitle" = "Scènes visuelles interactives";
+"module.media_player.title" = "Media Player";
+"module.media_player.subtitle" = "Lecteur multimédia contrôlé par le regard";
+
+/* Toolbar */
+"toolbar.calibration" = "Calibration";
+"toolbar.settings" = "Réglages";
+
+/* Welcome */
+"welcome.title" = "Bienvenue";
+"welcome.description" = "Sélectionnez un module dans la liste pour commencer.";
+
+/* Settings */
+"settings.eye_tracking" = "Suivi du regard";
+"settings.gaze_cursor" = "Curseur du regard";
+"settings.appearance" = "Apparence";
+"settings.appearance.system" = "Automatique";
+"settings.appearance.light" = "Clair";
+"settings.appearance.dark" = "Sombre";
+
+/* Calibration */
+"calibration.title" = "Calibration";
+"calibration.camera.unavailable" = "Caméra indisponible";
+"calibration.camera.request" = "La calibration nécessite l'accès à la caméra TrueDepth. Aucune image ne quitte l'appareil.";
+"calibration.camera.denied" = "L'accès à la caméra a été refusé. Activez-le dans les Réglages.";
+"calibration.camera.restricted" = "L'accès à la caméra est restreint sur cet appareil.";
+"calibration.camera.ready" = "Prêt à calibrer.";
+"calibration.camera.simulator" = "Le suivi du regard nécessite un appareil avec caméra TrueDepth.";
+"calibration.camera.authorize" = "Autoriser la caméra";
+"calibration.camera.open_settings" = "Ouvrir les Réglages";
+"calibration.progress %lld %lld" = "Cible %1$lld sur %2$lld";
+"calibration.instruction.1" = "Regardez le point en haut à gauche";
+"calibration.instruction.2" = "Regardez le point en haut au centre";
+"calibration.instruction.3" = "Regardez le point en haut à droite";
+"calibration.instruction.4" = "Regardez le point à gauche";
+"calibration.instruction.5" = "Regardez le point au centre";
+"calibration.instruction.6" = "Regardez le point à droite";
+"calibration.instruction.7" = "Regardez le point en bas à gauche";
+"calibration.instruction.8" = "Regardez le point en bas au centre";
+"calibration.instruction.9" = "Regardez le point en bas à droite";
+
+/* Accessibility */
+"a11y.calibration" = "Ouvrir l'écran de calibration";
+"a11y.calibration.target" = "Cible de calibration. Touchez quand vous l'avez regardée.";
+"a11y.module.hint" = "Touchez deux fois pour ouvrir ce module";

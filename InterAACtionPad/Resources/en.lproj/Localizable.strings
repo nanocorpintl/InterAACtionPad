@@ -1,0 +1,52 @@
+/* App */
+"app.title" = "InterAACtionPad";
+
+/* Modules */
+"module.augcom.title" = "AugCom";
+"module.augcom.subtitle" = "Pictographic communication board";
+"module.visual_scene.title" = "Visual Scene";
+"module.visual_scene.subtitle" = "Interactive visual scenes";
+"module.media_player.title" = "Media Player";
+"module.media_player.subtitle" = "Gaze-controlled media player";
+
+/* Toolbar */
+"toolbar.calibration" = "Calibration";
+"toolbar.settings" = "Settings";
+
+/* Welcome */
+"welcome.title" = "Welcome";
+"welcome.description" = "Select a module from the list to get started.";
+
+/* Settings */
+"settings.eye_tracking" = "Eye tracking";
+"settings.gaze_cursor" = "Gaze cursor";
+"settings.appearance" = "Appearance";
+"settings.appearance.system" = "Automatic";
+"settings.appearance.light" = "Light";
+"settings.appearance.dark" = "Dark";
+
+/* Calibration */
+"calibration.title" = "Calibration";
+"calibration.camera.unavailable" = "Camera unavailable";
+"calibration.camera.request" = "Calibration requires access to the TrueDepth camera. No image leaves the device.";
+"calibration.camera.denied" = "Camera access was denied. Enable it in Settings.";
+"calibration.camera.restricted" = "Camera access is restricted on this device.";
+"calibration.camera.ready" = "Ready to calibrate.";
+"calibration.camera.simulator" = "Eye tracking requires a device with TrueDepth camera.";
+"calibration.camera.authorize" = "Authorize camera";
+"calibration.camera.open_settings" = "Open Settings";
+"calibration.progress %lld %lld" = "Target %1$lld of %2$lld";
+"calibration.instruction.1" = "Look at the top-left target";
+"calibration.instruction.2" = "Look at the top-center target";
+"calibration.instruction.3" = "Look at the top-right target";
+"calibration.instruction.4" = "Look at the left target";
+"calibration.instruction.5" = "Look at the center target";
+"calibration.instruction.6" = "Look at the right target";
+"calibration.instruction.7" = "Look at the bottom-left target";
+"calibration.instruction.8" = "Look at the bottom-center target";
+"calibration.instruction.9" = "Look at the bottom-right target";
+
+/* Accessibility */
+"a11y.calibration" = "Open calibration screen";
+"a11y.calibration.target" = "Calibration target. Tap once you looked at it.";
+"a11y.module.hint" = "Double tap to open this module";
